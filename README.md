@@ -21,6 +21,9 @@ the size of individual debt records.
 
 ---
 
+<img width="855" height="734" alt="Screenshot 2026-04-13 194851" src="https://github.com/user-attachments/assets/1b39a856-507d-4f91-a490-a00170cc82b0" />
+
+
 ## 📁 Repository Contents
 
 | File | Description |
@@ -94,6 +97,21 @@ ggplot(top10, aes(x = reorder(country_name, total_debt),
 | 8 | Patchwork dashboard | Graphs 1–4 combined in one output |
 
 ---
+
+<img width="834" height="726" alt="Screenshot 2026-04-13 194859" src="https://github.com/user-attachments/assets/4b4a102c-2337-4195-9beb-9bd466ac8597" />
+
+<img width="867" height="724" alt="Screenshot 2026-04-13 194912" src="https://github.com/user-attachments/assets/7ba4bb2a-24ee-489b-bf90-2a8bce655adf" />
+
+<img width="841" height="729" alt="Screenshot 2026-04-13 194922" src="https://github.com/user-attachments/assets/249c5fe3-04d3-406a-81f4-f013aab3fcff" />
+
+<img width="854" height="694" alt="Screenshot 2026-04-13 194930" src="https://github.com/user-attachments/assets/8bf331ca-052f-441f-b73d-6ed702214845" />
+
+<img width="851" height="704" alt="Screenshot 2026-04-13 194937" src="https://github.com/user-attachments/assets/8abe3fcd-0c5e-4954-b2f0-a96b79f074b1" />
+
+<img width="860" height="727" alt="Screenshot 2026-04-13 194944" src="https://github.com/user-attachments/assets/9b2ccd1f-8fb4-4ec4-8d8e-be016941bbe0" />
+
+<img width="861" height="700" alt="Screenshot 2026-04-13 194951" src="https://github.com/user-attachments/assets/17c9e838-62b0-47c4-8adf-99b109c6ab0e" />
+
 
 ## 📊 Excel Dashboard — 5 Sheets
 
